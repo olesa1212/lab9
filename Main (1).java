@@ -8,14 +8,14 @@ void main() {
     System.out.println("Введите год поступления:");
     int date = scan2.nextInt();
     System.out.println("Введите адресс:");
-    String adress = scan1.nextLine();
+    String adr = scan1.nextLine();
     System.out.println("Введите телефон:");
     String tel = scan1.nextLine();
     System.out.println("Введите курс:");
-    String kurs = scan1.nextLine();
+    String k = scan1.nextLine();
     System.out.println("Введите факультет:");
     String fac = scan1.nextLine();
-    arr[i] = new Student(fio, date, adress, tel, kurs, fac);
+    arr[i] = new Student(fio, date, adr, tel, k, fac);
   }
   System.out.println();
   for(int i = 0; i < arr.length; i++){
@@ -39,16 +39,16 @@ void main() {
 class Student{
   private String fio;
   private int date;
-  private String adress;
+  private String adr;
   private String tel;
-  private String kurs;
+  private String k;
   private String fac;
-  Student(String fio, int date, String adress, String tel, String kurs, String fac){
+  Student(String fio, int date, String adr, String tel, String k, String fac){
     this.fio = fio;
     this.date = date;
-    this.adress = adress;
+    this.adr = adr;
     this.tel = tel;
-    this.kurs = kurs;
+    this.k = k;
     this.fac = fac;
   }
   String getFio(){
@@ -63,8 +63,8 @@ class Student{
   int getDate(){
     return this.date;
   }
-  String getAdress(){
-    return this.adress;
+  String getAdr(){
+    return this.adr;
   }
   String getTel(){
     return this.tel;
@@ -72,8 +72,8 @@ class Student{
   void setTel(String tel){
     this.tel = tel;
   }
-  void setKurs(String kurs){
-    this.kurs = kurs;
+  void setK(String kurs){
+    this.k = k;
   }
   String getFac(){
     return this.fac;
